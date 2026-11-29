@@ -1,0 +1,6 @@
+id=powerbalance
+name=PowerBalance · 智能续航与电池管理
+version=2.3.0
+versionCode=230
+author=亦风信子QwQ
+description=原 PowerKing 更名。四档智能待机、自选应用后台管理与实时电池监测，保留原厂性能及温控，提供液态玻璃 WebUI 和可恢复的省电策略。
