@@ -1,4 +1,5 @@
-# PowerBalance · 智能续航与电池管理 2.3.0
+# PowerBalance｜极致省电模块
+# PowerBalance | Smart Battery & Power Management
 原 PowerKing 模块更名。Bug 反馈：zmdl666888@gmail.com。
 开发者：亦风信子QwQ
 
