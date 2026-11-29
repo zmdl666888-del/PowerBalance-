@@ -1,6 +1,6 @@
 # PowerBalance · 智能续航与电池管理 2.3.0
 原 PowerKing 模块更名。Bug 反馈：zmdl666888@gmail.com。
-开发者：亦风信子QwQ（头像由用户提供）。
+开发者：亦风信子QwQ
 
 ## 安装与使用
 1. 已 Root、Android 10+。先备份数据，避免和其他后台管理模块同时启用。
