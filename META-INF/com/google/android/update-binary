@@ -1,0 +1,9 @@
+#!/sbin/sh
+umask 022
+OUTFD=$2
+ZIPFILE=$3
+export OUTFD ZIPFILE
+[ -f /data/adb/magisk/util_functions.sh ] || { echo 'Magisk booted installation required'; exit 1; }
+. /data/adb/magisk/util_functions.sh
+install_module
+exit 0
